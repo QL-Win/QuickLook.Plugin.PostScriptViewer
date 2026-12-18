@@ -2,11 +2,14 @@
 
 # QuickLook.Plugin.PostScriptViewer
 
-This plugin previews PS and EPS files.
+> [!WARNING]
+> PostScriptViewer is retired and no longer maintained. Use [PDLViewer](https://github.com/emako/QuickLook.Plugin.PDLViewer) to preview PostScript (`.ps`) and EPS (`.eps`) files in QuickLook.
 
-## Try out
+## Migrating to PDLViewer
 
-See https://github.com/QL-Win/QuickLook/wiki/Available-Plugins.
+[Remove PostScriptViewer](https://github.com/QL-Win/QuickLook/wiki/Available-Plugins#how-to-remove-a-plugin) before installing [PDLViewer](https://github.com/emako/QuickLook.Plugin.PDLViewer#installation-and-use) to avoid conflicts.
+
+[Previous releases](https://github.com/QL-Win/QuickLook.Plugin.PostScriptViewer/releases) remain available for users who need the original plugin.
 
 ## Development
 
